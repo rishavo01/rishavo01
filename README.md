@@ -21,47 +21,63 @@
 
 ---
 
-### Building software for real-world problems.
 
-I'm Rishav Singh, a software developer and founder based in Nepal. I build software that simplifies business operations and solves practical problems.
+## Turning ideas into working products.
 
-My work spans software engineering, product development, system architecture and entrepreneurship.
+I'm Rishav, a developer and entrepreneur from Nepal.
 
-### Currently building
+I enjoy taking complicated problems and turning
+them into simple, reliable software. Most of my
+time goes into building products, understanding
+systems, and learning through experimentation.
 
-**[MeroPharma](https://meropharma.com)** — A multi-tenant pharmacy management platform.
+## What I'm working on
 
-- Operations: Billing, inventory, purchases and sales.
-- Business management: Reporting, analytics and multi-store management.
-- Architecture: Tenant-scoped data, role-based access and scalable infrastructure.
+**[MeroPharma](https://meropharma.com)**
 
-**[Inspired IT Services](https://inspireditservices.com)** — Building digital solutions for businesses.
+Building a modern operating system for pharmacies,
+bringing billing, inventory, and business management
+into one platform.
 
-**Discipline OS** — A personal system for habits, productivity and discipline.
+**[Inspired IT Services](https://inspireditservices.com)**
 
-I believe good software should be useful, reliable and built around real human needs.
+Helping businesses move forward through technology
+and practical digital solutions.
 
-### Engineering stack
+**Discipline OS**
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | React, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express |
-| Database | PostgreSQL, Prisma |
-| Infrastructure | Linux, Docker, Nginx |
-| Architecture | REST APIs, Multi-tenant SaaS |
-| Tools | Git, GitHub, Vite |
+An experiment in building better personal systems
+for consistency, focus, and productivity.
 
-### Beyond the code
+## What I work with
 
-Exploring computer engineering, artificial intelligence, entrepreneurship and building technology from Nepal.
+- **Interfaces:** React, TypeScript, Tailwind CSS
+- **Systems:** Node.js, Express, REST APIs
+- **Data:** PostgreSQL, Prisma
+- **Infrastructure:** Docker, Linux, Nginx
+- **Architecture:** Multi-tenant SaaS, system design
 
-### Connect
+## Things I'm curious about
 
-[Portfolio](https://rishavsingh.com.np) · [MeroPharma](https://meropharma.com) · [Inspired IT Services](https://inspireditservices.com)
+- Artificial intelligence and automation
+- Computer engineering
+- Distributed systems
+- Building sustainable software businesses
+- Technology's potential in Nepal
+
+## My approach
+
+Build something useful.
+Put it in the hands of real people.
+Learn, improve, and repeat.
+
+## Find me
+
+[Website](https://rishavsingh.com.np) ·
+[MeroPharma](https://meropharma.com) ·
+[Inspired IT Services](https://inspireditservices.com)
 
 ---
 
-<div align="center">
-<sub>Built with curiosity. Driven by purpose.</sub>
-</div>
+<sub>Stay curious. Keep building.</sub>
+
