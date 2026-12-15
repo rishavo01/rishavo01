@@ -1,8 +1,9 @@
 # Profile design & maintenance
 
-This is a preview redesign for `rishavo01/rishavo01`. The original README is
-preserved in [README.original.md](README.original.md). The source branch is
-`codex/profile-cinematic-preview`; main is not modified by this work.
+This is the published profile design for `rishavo01/rishavo01`. The original
+README is preserved in [README.original.md](README.original.md). The redesign
+was reviewed on `codex/profile-cinematic-preview` and merged into `main`.
+GitHub displays the README from `main` on https://github.com/rishavo01.
 
 ## Design
 
@@ -69,8 +70,8 @@ source changes to main or the preview branch. It regenerates statistics and
 uses [Platane/snk](https://github.com/Platane/snk), pinned to commit
 `d8f6715049803e982ee5ff501b6b9b7d5deeb09b` (v3), for the real contribution
 snake. The bot commits only `assets/generated/` on the branch that triggered
-the run. It never merges the preview branch. Scheduled runs start on the
-default branch after this change is merged. No personal access token is required.
+the run. It never merges branches. Scheduled runs refresh the default branch
+(`main`) daily. No personal access token is required.
 
 `Check profile README` checks image validity, local references, the preserved
 introduction, verified destination coverage, and the arithmetic of recorded data.
@@ -93,7 +94,8 @@ statistics loaded at 390 pixels, and the page had no horizontal overflow.
 Both `Check profile README` and `Refresh profile assets` succeeded on GitHub,
 including GraphQL-backed data and a generated snake committed by the bot.
 `scripts/capture-preview.mjs` captures the local preview, and
-`scripts/verify-github.mjs` checks the current branch's actual GitHub render.
+`scripts/verify-github.mjs` checks the current branch's actual GitHub render;
+`node scripts/verify-github.mjs --profile` verifies the public profile itself.
 They use system Edge on Windows or Playwright Chromium elsewhere; set
 `PLAYWRIGHT_CHANNEL` to choose another installed browser. Captures are ignored
 under `.preview/`.
