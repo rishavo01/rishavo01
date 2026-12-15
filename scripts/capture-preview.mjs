@@ -1,7 +1,8 @@
 import { chromium } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
 await mkdir('.preview',{recursive:true});
-const browser=await chromium.launch({channel:'msedge',headless:true});
+const channel=process.env.PLAYWRIGHT_CHANNEL || (process.platform==='win32'?'msedge':undefined);
+const browser=await chromium.launch({channel,headless:true});
 try {
   for (const [name,width] of [['desktop',1100],['mobile',390]]) {
     const page=await browser.newPage({viewport:{width,height:1000},deviceScaleFactor:1});

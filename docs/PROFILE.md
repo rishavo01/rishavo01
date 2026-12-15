@@ -87,6 +87,17 @@ node scripts/preview.mjs
 Preview at `http://127.0.0.1:5188`; the real GitHub branch is the authoritative
 render because GitHub may sanitize or proxy markup differently.
 
+The preview branch was also checked on GitHub itself: all 43 README images
+loaded, the three responsive picture sources survived sanitization, compact
+statistics loaded at 390 pixels, and the page had no horizontal overflow.
+Both `Check profile README` and `Refresh profile assets` succeeded on GitHub,
+including GraphQL-backed data and a generated snake committed by the bot.
+`scripts/capture-preview.mjs` captures the local preview, and
+`scripts/verify-github.mjs` checks the current branch's actual GitHub render.
+They use system Edge on Windows or Playwright Chromium elsewhere; set
+`PLAYWRIGHT_CHANNEL` to choose another installed browser. Captures are ignored
+under `.preview/`.
+
 ## Link provenance
 
 Checked against the current published portfolio on December 15, 2026:
