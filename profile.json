@@ -1,0 +1,27 @@
+{
+  "username": "rishavo01",
+  "name": "Rishav Singh",
+  "tagline": "Developer. Founder. Always building.",
+  "socials": [
+    { "id": "github", "label": "GitHub", "url": "https://github.com/rishavo01", "source": "Current GitHub profile" },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/rishav-singh-521538369/", "source": "Published at https://rishavsingh.com.np and in prior profile README" },
+    { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/rishav690999/", "source": "Published at https://rishavsingh.com.np" },
+    { "id": "x", "label": "X", "url": "https://x.com/Rishav60999", "source": "Published at https://rishavsingh.com.np and in prior profile README" },
+    { "id": "email", "label": "Email", "url": "mailto:contact@rishavsingh.com.np", "source": "Published at https://rishavsingh.com.np" },
+    { "id": "portfolio", "label": "Portfolio", "url": "https://rishavsingh.com.np", "source": "Existing README and live HTTP 200" }
+  ],
+  "projects": [
+    { "id": "meropharma", "name": "MeroPharma", "category": "PHARMACY OPERATING SYSTEM", "number": "01", "url": "https://meropharma.com", "description": "Building a modern operating system for pharmacies, bringing billing, inventory, and business management into one platform.", "motif": "pharmacy" },
+    { "id": "inspired", "name": "Inspired IT Services", "category": "TECHNOLOGY & DIGITAL SOLUTIONS", "number": "02", "url": "https://inspireditservices.com", "description": "Helping businesses move forward through technology and practical digital solutions.", "motif": "systems" },
+    { "id": "discipline", "name": "Discipline OS", "category": "CONSISTENCY / FOCUS / PRODUCTIVITY", "number": "03", "url": "https://github.com/rishavo01/Discipline-OS", "description": "An experiment in building better personal systems for consistency, focus, and productivity.", "motif": "orbit" },
+    { "id": "portfolio", "name": "Portfolio", "category": "THE PERSONAL WORKSPACE", "number": "04", "url": "https://rishavsingh.com.np", "description": "Software. Startups. Building things that matter. A home for my work, experiments, and ideas.", "motif": "portal" }
+  ],
+  "stack": [
+    { "label": "Frontend", "icons": ["React", "Typescript", "Javascript", "Tailwindcss", "Vite"] },
+    { "label": "Backend", "icons": ["Nodedotjs", "Express", "Openjdk", "Springboot"] },
+    { "label": "Database", "icons": ["Postgresql", "Prisma", "Mysql", "Mongodb"] },
+    { "label": "Infrastructure", "icons": ["Docker", "Linux", "Nginx", "Git"] },
+    { "label": "AI / ML — exploring", "icons": ["Python", "Numpy", "Pandas"] },
+    { "label": "Web3 — exploring", "icons": ["Ethereum", "Wagmi"] }
+  ]
+}
