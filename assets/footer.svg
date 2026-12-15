@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Stay curious. Keep building."><title>Stay curious. Keep building.</title><defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#171d25"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs><g font-family="Arial,Helvetica,sans-serif">
+<defs><linearGradient id="horizon"><stop stop-color="#0d1117"/><stop offset=".5" stop-color="#526477"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<path d="M0 35h900" stroke="url(#horizon)"/><path d="M0 115h900" stroke="#1d2732"/>
+<text x="450" y="75" fill="#d2dae2" font-size="19" text-anchor="middle" letter-spacing="6">STAY CURIOUS. KEEP BUILDING.</text>
+<text x="450" y="100" fill="#7e8c9c" font-size="10" text-anchor="middle" letter-spacing="2">KATHMANDU, NEPAL  /  IDEAS → SYSTEMS → IMPACT</text>
+<circle cy="35" r="2" fill="#e1e9f0"><animate attributeName="cx" values="0;900" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="12s" repeatCount="indefinite"/></circle></g></svg>

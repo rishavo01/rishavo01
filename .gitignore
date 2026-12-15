@@ -1,0 +1,8 @@
+node_modules/
+.preview/
+.cache/
+docs/*source.html
+docs/*.tmp.json
+*.log
+.env
+.env.*
