@@ -26,7 +26,7 @@ try {
   }
   const links = await article.locator('a[href]').evaluateAll(anchors => anchors.map(anchor => anchor.href));
   for (const { url: destination } of [...profile.socials, ...profile.projects]) {
-    assert.ok(links.includes(destination), `Missing verified destination: ${destination}`);
+    assert.ok(links.includes(new URL(destination).href), `Missing verified destination: ${destination}`);
   }
   for (const [name, width] of [['desktop', 1440], ['mobile', 390]]) {
     await page.setViewportSize({ width, height: 1000 });
