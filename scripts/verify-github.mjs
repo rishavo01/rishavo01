@@ -28,6 +28,12 @@ try {
   for (const { url: destination } of [...profile.socials, ...profile.projects]) {
     assert.ok(links.includes(new URL(destination).href), `Missing verified destination: ${destination}`);
   }
+  for (const project of profile.projects) {
+    const banner=article.locator(`img[alt^="${project.name} —"]`);
+    const card=banner.locator('xpath=ancestor::td[1]');
+    const cardLinks=await card.locator('a[href]').evaluateAll(anchors=>anchors.map(anchor=>anchor.href));
+    assert.equal(cardLinks.filter(href=>href===new URL(project.url).href).length,3,`Banner, title and action must link to ${project.name}`);
+  }
   for (const [name, width] of [['desktop', 1440], ['mobile', 390]]) {
     await page.setViewportSize({ width, height: 1000 });
     await article.locator('img').evaluateAll(images => Promise.all(images.map(image =>
@@ -39,7 +45,7 @@ try {
     assert.equal(images.length, expectedImages, 'Unexpected README image count');
     assert.deepEqual(images.filter(image => !image.loaded), [], 'Every README image must load');
     if (ref === 'main') assert.ok(images.every(image => !image.source.includes('codex/profile-cinematic-preview')), 'Assets must resolve on main');
-    const pictures = await article.locator('picture img').evaluateAll(images => images.map(image => ({ source: image.currentSrc, width: image.naturalWidth })));
+    const pictures = await article.locator('picture img').evaluateAll(images => images.filter(image => /\/(statistics|streaks|activity)(-compact)?\.svg/.test(image.currentSrc)).map(image => ({ source: image.currentSrc, width: image.naturalWidth })));
     assert.equal(pictures.length, 3, 'Responsive statistics must survive GitHub sanitization');
     assert.ok(pictures.every(image => image.width === (name === 'mobile' ? 440 : 900)), 'Wrong responsive statistics variant');
     const fit = await page.evaluate(() => ({ viewport: innerWidth, scrollWidth: document.documentElement.scrollWidth }));
@@ -49,6 +55,20 @@ try {
     results.viewports.push(result);
     console.log(JSON.stringify(result));
   }
+  results.snakeThemes=[];
+  for (const scheme of ['dark','light']) {
+    await page.emulateMedia({colorScheme:scheme});
+    const file=`snake-${scheme}.svg`;
+    await page.waitForFunction(file=>[...document.querySelectorAll('article.markdown-body picture img')]
+      .some(image=>image.currentSrc.includes(file)&&image.complete&&image.naturalWidth>0),file,{timeout:30000});
+    const snake=await article.locator('picture img').evaluateAll(images=>images.filter(image=>image.currentSrc.includes('snake-')).map(image=>({source:image.currentSrc,width:image.naturalWidth,height:image.naturalHeight})));
+    assert.equal(snake.length,1,`Expected the ${scheme} snake variant`);
+    results.snakeThemes.push({scheme,...snake[0]});
+  }
+  console.log('Snake themes',JSON.stringify(results.snakeThemes));
+  const externalTargets=await article.locator('a[href^="https://"]').evaluateAll(anchors=>anchors.filter(anchor=>anchor.querySelector('img[src*="social/"]')).map(anchor=>({url:anchor.href,target:anchor.target||null})));
+  results.socialTargets=externalTargets;
+  console.log('GitHub rendered social targets',JSON.stringify(externalTargets));
   await writeFile(`.preview/${capture}-verification.json`, JSON.stringify(results, null, 2));
   console.log(`Verified ${url}: ${expectedImages} images, all sections and links, desktop and mobile.`);
 } finally { await browser.close(); }

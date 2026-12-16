@@ -73,6 +73,18 @@ snake. The bot commits only `assets/generated/` on the branch that triggered
 the run. It never merges branches. Scheduled runs refresh the default branch
 (`main`) daily. No personal access token is required.
 
+The snake uses the pinned action's built-in `github-dark` and `github-light`
+green contribution palettes, selected with a color-scheme-aware picture.
+`snake.svg` remains a light-palette fallback. All variants use the same actual
+GitHub contribution data and retain the generated snake animation.
+
+Project banners, headings and action links are separate clickable anchors.
+Social icons link to the owner-published destinations below. External anchors
+request `target="_blank"` with `rel="noopener noreferrer"`; GitHub controls
+sanitization and may remove these attributes. Ctrl/Cmd-click or the browser's
+Open link in new tab command remains available wherever GitHub does not retain
+the target attribute. A README cannot override GitHub's navigation behavior.
+
 `Check profile README` checks image validity, local references, the preserved
 introduction, verified destination coverage, and the arithmetic of recorded data.
 

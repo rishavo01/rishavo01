@@ -26,6 +26,25 @@ for (const path of paths) if (/\.(svg|webp|png)$/.test(path)) {
   if (!metadata.width || !metadata.height) throw Error(`Invalid image: ${path}`);
 }
 const profile=JSON.parse(await readFile('profile.json','utf8'));
+for (const project of profile.projects) {
+  const banner=tree.find(node=>node.tagName==='img' && attrs(node).src===`assets/projects/${project.id}.svg`);
+  if (banner?.parentNode?.tagName!=='a' || attrs(banner.parentNode).href!==project.url) throw Error(`Project banner must link to ${project.url}`);
+  const card=banner.parentNode.parentNode;
+  const links=nodes(card).filter(node=>node.tagName==='a' && attrs(node).href===project.url);
+  if (links.length<3 || !links.some(node=>node.parentNode?.tagName==='h3')) throw Error(`Project title and action must be clickable: ${project.name}`);
+}
+for (const social of profile.socials) {
+  const image=tree.find(node=>node.tagName==='img' && attrs(node).src===`assets/social/${social.id}.svg`);
+  if (image?.parentNode?.tagName!=='a' || attrs(image.parentNode).href!==social.url) throw Error(`Social icon must link to ${social.url}`);
+}
+for (const node of tree.filter(node=>node.tagName==='a' && /^https?:/.test(attrs(node).href||''))) {
+  const a=attrs(node);
+  if (a.target!=='_blank' || !a.rel?.includes('noopener')) throw Error(`External link must request safe new-tab navigation: ${a.href}`);
+}
+for (const [file,color] of [['snake-dark.svg','#01311f'],['snake-light.svg','#9be9a8']]) {
+  const snake=await readFile(`assets/generated/${file}`,'utf8');
+  if (!snake.includes(`--c1:${color}`) || !snake.includes('@keyframes')) throw Error(`Expected native green animated snake: ${file}`);
+}
 for (const {url} of [...profile.socials,...profile.projects]) if (!readme.includes(url)) throw Error(`Verified link omitted: ${url}`);
 for (const text of [profile.tagline,"I'm Rishav, a developer and entrepreneur from Nepal.",
   'I enjoy taking complicated problems and turning them into simple, reliable software.',

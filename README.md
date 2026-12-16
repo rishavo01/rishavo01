@@ -2,11 +2,11 @@
 
 <img src="assets/hero.webp" width="100%" alt="RISHAV SINGH — developer, founder and builder; an original monochrome Himalayan landscape" />
 
-<a href="https://github.com/rishavo01"><img src="https://komarev.com/ghpvc/?username=rishavo01&amp;label=PROFILE+VIEWS&amp;color=30363d&amp;style=for-the-badge" alt="Profile view counter, supplied by Komarev" height="28" /></a>
+<a href="https://github.com/rishavo01" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=rishavo01&amp;label=PROFILE+VIEWS&amp;color=30363d&amp;style=for-the-badge" alt="Profile view counter, supplied by Komarev" height="28" /></a>
 &nbsp;
-<a href="https://github.com/rishavo01?tab=repositories"><img src="assets/generated/stars.svg" alt="Stars across my public repositories, refreshed daily from GitHub" height="28" /></a>
+<a href="https://github.com/rishavo01?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="assets/generated/stars.svg" alt="Stars across my public repositories, refreshed daily from GitHub" height="28" /></a>
 &nbsp;
-<a href="https://github.com/rishavo01?tab=followers"><img src="assets/generated/followers.svg" alt="GitHub followers, refreshed daily from GitHub" height="28" /></a>
+<a href="https://github.com/rishavo01?tab=followers" target="_blank" rel="noopener noreferrer"><img src="assets/generated/followers.svg" alt="GitHub followers, refreshed daily from GitHub" height="28" /></a>
 
 ### Developer. Founder. Always building.
 
@@ -15,7 +15,7 @@
 **Software. Startups. Building things that matter.**<br />
 <sub>ENGINEERING &nbsp; / &nbsp; PRODUCT &nbsp; / &nbsp; ENTREPRENEURSHIP</sub>
 
-[MeroPharma](https://meropharma.com) &nbsp; · &nbsp; [Portfolio](https://rishavsingh.com.np) &nbsp; · &nbsp; [Inspired IT Services](https://inspireditservices.com)
+<a href="https://meropharma.com" target="_blank" rel="noopener noreferrer">MeroPharma</a> &nbsp; · &nbsp; <a href="https://rishavsingh.com.np" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp; · &nbsp; <a href="https://inspireditservices.com" target="_blank" rel="noopener noreferrer">Inspired IT Services</a>
 
 </div>
 
@@ -62,13 +62,13 @@
 <h2 align="center">03 &nbsp; / &nbsp; Let's connect</h2>
 
 <p align="center">
-<a href="https://github.com/rishavo01"><img src="assets/social/github.svg" alt="GitHub" width="120" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/rishav-singh-521538369/"><img src="assets/social/linkedin.svg" alt="LinkedIn" width="120" /></a>&nbsp;
-<a href="https://www.instagram.com/rishav690999/"><img src="assets/social/instagram.svg" alt="Instagram" width="120" /></a>
+<a href="https://github.com/rishavo01" target="_blank" rel="noopener noreferrer"><img src="assets/social/github.svg" alt="GitHub" width="120" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/rishav-singh-521538369/" target="_blank" rel="noopener noreferrer"><img src="assets/social/linkedin.svg" alt="LinkedIn" width="120" /></a>&nbsp;
+<a href="https://www.instagram.com/rishav690999/" target="_blank" rel="noopener noreferrer"><img src="assets/social/instagram.svg" alt="Instagram" width="120" /></a>
 <br /><br />
-<a href="https://x.com/Rishav60999"><img src="assets/social/x.svg" alt="X" width="120" /></a>&nbsp;
+<a href="https://x.com/Rishav60999" target="_blank" rel="noopener noreferrer"><img src="assets/social/x.svg" alt="X" width="120" /></a>&nbsp;
 <a href="mailto:contact@rishavsingh.com.np"><img src="assets/social/email.svg" alt="Email Rishav" width="120" /></a>&nbsp;
-<a href="https://rishavsingh.com.np"><img src="assets/social/portfolio.svg" alt="Portfolio" width="120" /></a>
+<a href="https://rishavsingh.com.np" target="_blank" rel="noopener noreferrer"><img src="assets/social/portfolio.svg" alt="Portfolio" width="120" /></a>
 </p>
 
 <br />
@@ -169,30 +169,30 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://meropharma.com"><img src="assets/projects/meropharma.svg" width="100%" alt="MeroPharma — pharmacy operating system" /></a>
-<h3><a href="https://meropharma.com">MeroPharma</a></h3>
+<a href="https://meropharma.com" target="_blank" rel="noopener noreferrer"><img src="assets/projects/meropharma.svg" width="100%" alt="MeroPharma — pharmacy operating system" /></a>
+<h3><a href="https://meropharma.com" target="_blank" rel="noopener noreferrer">MeroPharma</a></h3>
 <p>Building a modern operating system for pharmacies, bringing billing, inventory, and business management into one platform.</p>
-<p><a href="https://meropharma.com">Explore MeroPharma ↗</a></p>
+<p><a href="https://meropharma.com" target="_blank" rel="noopener noreferrer">Explore MeroPharma ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://inspireditservices.com"><img src="assets/projects/inspired.svg" width="100%" alt="Inspired IT Services — technology and digital solutions" /></a>
-<h3><a href="https://inspireditservices.com">Inspired IT Services</a></h3>
+<a href="https://inspireditservices.com" target="_blank" rel="noopener noreferrer"><img src="assets/projects/inspired.svg" width="100%" alt="Inspired IT Services — technology and digital solutions" /></a>
+<h3><a href="https://inspireditservices.com" target="_blank" rel="noopener noreferrer">Inspired IT Services</a></h3>
 <p>Helping businesses move forward through technology and practical digital solutions.</p>
-<p><a href="https://inspireditservices.com">Explore Inspired IT ↗</a></p>
+<p><a href="https://inspireditservices.com" target="_blank" rel="noopener noreferrer">Explore Inspired IT ↗</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/rishavo01/Discipline-OS"><img src="assets/projects/discipline.svg" width="100%" alt="Discipline OS — consistency, focus and productivity" /></a>
-<h3><a href="https://github.com/rishavo01/Discipline-OS">Discipline OS</a></h3>
+<a href="https://github.com/rishavo01/Discipline-OS" target="_blank" rel="noopener noreferrer"><img src="assets/projects/discipline.svg" width="100%" alt="Discipline OS — consistency, focus and productivity" /></a>
+<h3><a href="https://github.com/rishavo01/Discipline-OS" target="_blank" rel="noopener noreferrer">Discipline OS</a></h3>
 <p>An experiment in building better personal systems for consistency, focus, and productivity.</p>
-<p><a href="https://github.com/rishavo01/Discipline-OS">View the project ↗</a></p>
+<p><a href="https://github.com/rishavo01/Discipline-OS" target="_blank" rel="noopener noreferrer">View the project ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://rishavsingh.com.np"><img src="assets/projects/portfolio.svg" width="100%" alt="Portfolio — my personal workspace" /></a>
-<h3><a href="https://rishavsingh.com.np">Portfolio</a></h3>
+<a href="https://rishavsingh.com.np" target="_blank" rel="noopener noreferrer"><img src="assets/projects/portfolio.svg" width="100%" alt="Portfolio — my personal workspace" /></a>
+<h3><a href="https://rishavsingh.com.np" target="_blank" rel="noopener noreferrer">Portfolio</a></h3>
 <p>Software. Startups. Building things that matter. A home for my work, experiments, and ideas.</p>
-<p><a href="https://rishavsingh.com.np">Visit my portfolio ↗</a></p>
+<p><a href="https://rishavsingh.com.np" target="_blank" rel="noopener noreferrer">Visit my portfolio ↗</a></p>
 </td>
 </tr>
 </table>
@@ -203,7 +203,11 @@
 
 <p align="center"><sub>ONE CONTRIBUTION AT A TIME.</sub></p>
 
-<img src="assets/generated/snake.svg" width="100%" alt="Animated snake moving through my actual GitHub contribution calendar; refreshed automatically with GitHub Actions" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="assets/generated/snake-light.svg" />
+<img src="assets/generated/snake.svg" width="100%" alt="Animated snake moving through my actual GitHub contribution calendar in GitHub's native green palette; refreshed daily with GitHub Actions" />
+</picture>
 
 <br /><br />
 

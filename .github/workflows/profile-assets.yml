@@ -39,7 +39,9 @@ jobs:
         with:
           github_user_name: rishavo01
           outputs: |
-            assets/generated/snake.svg?color_snake=%23e6edf3&color_dots=%231b222b,%233b4755,%23687888,%23a2b1bf,%23e2e9f0
+            assets/generated/snake.svg?palette=github-light
+            assets/generated/snake-dark.svg?palette=github-dark
+            assets/generated/snake-light.svg?palette=github-light
       - run: npm test && npm run check
       - name: Commit generated assets on this branch
         env:
