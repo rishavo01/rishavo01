@@ -1,26 +1,21 @@
 {
   "username": "rishavo01",
-  "updatedAt": "2026-12-28T11:39:11.392Z",
+  "updatedAt": "2026-12-29T11:07:12.491Z",
   "source": {
     "profile": "GitHub REST API",
     "calendar": "GitHub GraphQL contributionsCollection"
   },
-  "from": "2025-12-29",
-  "to": "2026-12-28",
+  "from": "2025-12-30",
+  "to": "2026-12-29",
   "followers": 7,
   "repositories": 38,
   "stars": 1,
-  "contributions": 553,
+  "contributions": 550,
   "activeDays": 211,
   "peakDay": 21,
-  "current": 7,
+  "current": 8,
   "longest": 25,
   "days": [
-    {
-      "date": "2025-12-29",
-      "count": 4,
-      "level": 1
-    },
     {
       "date": "2025-12-30",
       "count": 0,
@@ -1838,6 +1833,11 @@
     },
     {
       "date": "2026-12-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-29",
       "count": 0,
       "level": 0
     }
